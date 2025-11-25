@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Madhu Varsha Portfolio</title>
+  <link rel="stylesheet" href="home.css" />
+</head>
+<body>
+  <h1>Madhu Varsha S</h1>
+  <div class="poster">
+  <p class="post">Aspiring Full Stack Developer</p>
+  <button onclick="toggled('about')">About Me</button>
+</div>
+
+<div><p id="about"></p></div>
+
+  <div class="works">
+    <button onclick="toggle('skill1')">Skills</button>
+    <div><p id="skill1"></p></div>
+
+    <button onclick="toggle('skill2')">Projects</button>
+    <div><p id="skill2"></p></div>
+
+    <button onclick="toggle('skill3')">Certifications & Achievements</button>
+    <div><p id="skill3"></p></div>
+
+    <button onclick="toggle('skill4')">Internship</button>
+    <div><p id="skill4"></p></div>
+  </div>
+
+  <script>
+    function toggled(id) {
+  const element = document.getElementById(id);
+  if (element.innerHTML.trim() !== "") {
+    element.innerHTML = "";
+    return;
+  }
+
+  if (id === "about") {
+    element.innerHTML = `
+      <div class="about-container">
+        <h2>About Me</h2>
+        <p> Computer Science Engineering Student | <b>Youth Red Cross (YRC)</b> Member</p>
+        <p>📍 Vilathikulam, Tamil Nadu</p>
+        <p>🎓 Velammal Engineering College, Chennai</p>
+        <p>📧 madhuvarsha666@example.com</p>
+        <p>💻 <b>GitHub:</b> <a href="https://github.com/madhuvarsha18" target="_blank">madhuvarsha18</a></p>
+        <p>🔗 <b>LinkedIn:</b> <a href="https://linkedin.com/in/madhu-varsha-s" target="_blank">Madhu Varsha S</a></p>
+      </div>
+    `;
+  }
+
+  // (keep your other existing skill1, skill2, etc. conditions here)
+}
+
+    function toggle(id) {
+      const element = document.getElementById(id);
+      if (element.innerHTML.trim() !== "") {
+        element.innerHTML = "";
+        return;
+      }
+
+      if (id === "skill1") {
+        element.innerHTML = `
+        <div class="skills-container">
+          <h2>Hard Skills</h2>
+          <div class="hard-skills">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="ReactJS">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" alt="NodeJS">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg" alt="ExpressJS">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" alt="MongoDB">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" alt="Java">
+          </div>
+
+          <h2>Tools</h2>
+          <div class="tools">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" alt="GitHub">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" alt="VS Code">
+            <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="Postman">
+          </div>
+
+          <h2>Soft Skills</h2>
+          <ul class="soft-skills">
+            <li>Communication</li>
+            <li>Problem Solving</li>
+            <li>Leadership</li>
+            <li>Teamwork</li>
+            <li>Adaptability</li>
+          </ul>
+        </div>`;
+      }
+
+      else if (id === "skill2") {
+        element.innerHTML = `
+        <div class="skills-container">
+          <h2>Projects</h2>
+          <div class="project">
+            <h3>🛒 SmartCartSync – Smart Inventory Management Dashboard</h3>
+            <p><b>Tools:</b> React.js, Node.js, Express.js, MongoDB, Chart.js</p>
+            <p><b>Outcome:</b> Improved inventory accuracy by 30% and reduced stock-out issues by 25%.</p>
+          </div>
+          <div class="project">
+            <h3>💰 BudgetWise – Personal Finance Tracker</h3>
+            <p><b>Tools:</b> React.js, Node.js, MongoDB, Tailwind CSS, JWT</p>
+            <p><b>Outcome:</b> Helped users manage expenses with 40% better tracking efficiency.</p>
+          </div>
+        </div>`;
+      }
+
+      else if (id === "skill3") {
+        element.innerHTML = `
+        <div class="skills-container">
+          <h2>Certifications & Achievements</h2>
+          <ul class="soft-skills">
+            <li>📘 CSS Fundamentals – LinkedIn Learning</li>
+            <li>🌐 REST API Development with Node.js – Udemy</li>
+            <li>📊 Data Science – NPTEL</li>
+            <li>❤️ Youth Red Cross (YRC) Member – Active in community service</li>
+          </ul>
+        </div>`;
+      }
+
+      else if (id === "skill4") {
+        element.innerHTML = `
+        <div class="skills-container">
+          <h2>💼 Internship</h2>
+          <h3>Backend Intern – Jeka Innovations, Kovilpatti, Tamil Nadu</h3>
+          <p>📅 May 2025 – June 2025</p>
+          <p>Developed backend using Node.js and handled REST APIs.</p>
+          <p>Gained hands-on experience in server-side development and full-stack workflows.</p>
+        </div>`;
+      }
+    }
+  </script>
+</body>
+</html>
